@@ -1,0 +1,26 @@
+# PyInstaller
+build/
+dist/
+*.spec
+*.exe
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+venv/
+.env
+
+# MacOS
+.DS_Store
+
+# IDEs
+.idea/
+.vscode/
+
+# Cartelle di scarto o vecchie
+non consegnato/
+
+# Media that is too large or auto-generated
+# assets/examples/*.MP4 (uncomment if you want to exclude big videos)
