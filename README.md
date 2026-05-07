@@ -6,8 +6,10 @@
 
 A Python desktop application to navigate 360-degree equirectangular images and videos using spherical-to-planar inverse mapping.
 
-> **Demo Preview**: 
-> *(Drag and drop your `video_1.MP4` here when editing the README on GitHub to show a real demo!)*
+> **Demo Preview**:
+> <img width="887" height="562" alt="Screenshot 2026-05-07 155137" src="https://github.com/user-attachments/assets/b5e4d368-ec84-4f4e-9a28-36bd89e88f9b" />
+> https://github.com/user-attachments/assets/0a81996a-f01a-4c78-a47e-9ebcae5f04d5
+
 
 ## 📖 Overview
 This project implements a navigation system for panoramic media. It corrects the distortions of an equirectangular image through geometric transformations, generating a distortion-free planar projection. 
